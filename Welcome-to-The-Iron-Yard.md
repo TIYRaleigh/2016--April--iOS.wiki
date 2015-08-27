@@ -23,7 +23,7 @@ Please conduct yourself with respect for the others in your class. This should b
 
 Instructors are generally available during the lab hours noted in the daily schedule, however responsibilities outside of classroom activities may reduce that availability. During office hours your instructors will be available to help you in person. You may be able to ask questions via Slack outside these times, but there’s no guarantee. If you'd like to schedule a dedicated session with one of your instructors, please use the **schedule** links provided.
 
-Please ask questions, but keep in mind that un-researched questions will likely be ignored or at best redirected towards research. When you ask a question, be prepared to present the research materials that you've gathered and your thoughts on those materials. Come to your instructors in pairs or groups whenever possible.
+Please ask questions, but keep in mind that un-researched questions will be redirected towards research. When you ask a question, be prepared to present the research materials that you've gathered and your thoughts on those materials. Come to your instructors in pairs or groups whenever possible.
 
 ## Who is a good student?
 
@@ -44,7 +44,7 @@ The Iron Yard uses a Pass/Fail grading system for assignments, and completion of
 
 Instructors will evaluate student performance with the campus director on a weekly basis. If the weekly evaluation shows that a student is having trouble, instructors and the campus director may meet with the student to discuss unsatisfactory progress and determine steps to improve performance.
 
-If instructors and the campus director do not see improvement, and must have more than two (2) meetings with a student regarding performance, that student may be asked to leave the current program.
+If instructors and the campus director do not see improvement after two meetings with a student regarding performance, that student may be asked to leave the current program.
 
 If you disagree with an evaluation, you may contact your instructor, the campus director, or file a complaint consistent with [the procedures outlined under the section titled **Complaints**](#complaints).
 
@@ -86,4 +86,4 @@ Students understand that in order to graduate from the program and to receive a 
 
 ## Complaints
 
-The Iron Yard strives to offer an amazing experience to prepare you for a career in the professional software development world. If you have any complaints, please send an email detailing the situation to your instructor and campus director and we will make our best attempt to resolve your issue. If escalation is necessary, our CEO Peter Barth will make the final decision on any potential resolution to your issue.
+The Iron Yard strives to offer an amazing experience to prepare you for a career in the professional software development world. If you have any complaints, please send an email detailing the situation to your instructor and campus director and we will make our best attempt to resolve your issue. If escalation is necessary, the Director of Instruction and the Director of Global Campus Operations will make the final decision on any potential resolution to your issue.
