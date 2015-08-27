@@ -42,13 +42,13 @@ We want to find people who are ready to take the leap into a software developmen
 
 We’re going to treat you like the grown-up you are when it comes to your class commitment. With that said, however, we have a system that ensures that you stay on track.
 
-The Iron Yard uses Pass/Fail grading system for assignments, and completion of the program is contingent upon a demonstrated proficiency of the curriculum as presented to your instructor.
+The Iron Yard uses a Pass/Fail grading system for assignments, and completion of the program is contingent upon a demonstrated proficiency of the curriculum as presented to your instructor.
 
 Instructors will evaluate student performance with the campus director on a weekly basis. If the weekly evaluation shows that a student is having trouble, instructors and the campus director may meet with the student to discuss unsatisfactory progress and determine steps to improve performance.
 
 If instructors and the campus director do not see improvement, and must have more than two (2) meetings with a student regarding performance, that student may be asked to leave the current program.
 
-If you disagree with an evaluation, you may contact your instructor, the campus director, or file a complaint consistent with [the procedures outlined under the section titled **Complaints**](#complaints)
+If you disagree with an evaluation, you may contact your instructor, the campus director, or file a complaint consistent with [the procedures outlined under the section titled **Complaints**](#complaints).
 
 > **Please note:** You may not re-enroll in the same program semester if you dropout, or are asked to leave. You must apply for a new program, and follow the same entrance requirements as if you are a new student.
 
