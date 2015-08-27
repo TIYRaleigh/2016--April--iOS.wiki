@@ -18,8 +18,6 @@ Please conduct yourself with respect for the others in your class. This should b
 
 * github: [@jcgohlke](https://github.com/jcgohlke)
 * twitter: [@akhenaten](https://twitter.com/akhenaten)
-* linkedin: https://linkedin.com/in/akhenaten
-* other: http://jgohlke.com
 
 ### Instructor Office Hours
 
