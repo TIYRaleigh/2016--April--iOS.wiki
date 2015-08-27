@@ -17,7 +17,7 @@ Please conduct yourself with respect for the others in your class. This should b
 > Teacher bio here
 
 * github: [@jcgohlke](https://github.com/jcgohlke)
-* twitter: [@al_the_x](https://twitter.com/akhenaten)
+* twitter: [@akhenaten](https://twitter.com/akhenaten)
 * linkedin: https://linkedin.com/in/akhenaten
 * other: http://jgohlke.com
 
