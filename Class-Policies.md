@@ -14,7 +14,7 @@ Please conduct yourself with respect for the others in your class. This should b
 
 ### Ben Gohlke ([schedule](https://calendly.com/akhenaten/get-help))
 
-> Teacher bio here
+Ben grew up in Orlando, Florida and has been a tech nerd of one type or another his whole life. After teaching himself Linux administration and shell scripting, he tackled desktop Java development on several different projects, including one for the Department of Defense. Following some more Java development in the private sector and a dabble in Windows .NET programming for the now defunct Windows Mobile platform, he got hooked on the unique challenge presented by the limiting constraints of mobile programming. Upon the iPhone release, Ben began a 5 year exploration of Cocoa and Objective-C. Recently discovering The Iron Yard, he changed course once again to become the iOS instructor for TIY's Orlando campus. Ben is ready to dive in head first and do his best to serve The Iron Yard and its students well. Oh, and occasionally he likes to actually dive for real, mostly in the spectacular reefs and shipwrecks off the coast of Florida.
 
 * github: [@jcgohlke](https://github.com/jcgohlke)
 * twitter: [@akhenaten](https://twitter.com/akhenaten)
