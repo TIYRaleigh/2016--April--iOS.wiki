@@ -63,16 +63,10 @@ However, we understand that conflicts arise. Just talk to us and let us know wha
 
 #### Holidays
 
-The Iron Yard observes the following holidays. Class will not meet on these days:
+For the Fall 2015 cohort, The Iron Yard campus will be closed on these days:
 
-* New Year’s Day
-* Martin Luther King’s Birthday
-* Memorial Day
-* Independence Day
-* Labor Day
-* Thanksgiving Day
-* Friday after Thanksgiving
-* Christmas Day
+* November 26-29 (Thanksgiving)
+* December 24-January 3 (Christmas and New Year's break)
 
 If you observe additional holidays and have concerns about the potential impact on your experience, please contact the campus director and your instructor.
 
