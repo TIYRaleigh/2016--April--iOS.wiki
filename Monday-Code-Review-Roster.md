@@ -11,4 +11,3 @@
 | Chris Stomp       |                         |
 | Pedro Trujillo    |                         |
 | Keron Williams    |                         |
-| ----------------- | ----------------------- |
