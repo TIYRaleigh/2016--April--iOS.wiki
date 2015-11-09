@@ -74,10 +74,6 @@ If you observe additional holidays and have concerns about the potential impact 
 
 Students understand that in order to graduate from the program and to receive a **Certificate of Completion**, they must successfully complete the required number of scheduled clock hours as specified in the catalog and on the **Student Enrollment Agreement**, satisfactorily pass assignments and satisfy all financial obligations to the School.
 
-#### Final Project Requirements
-
-> Coming soon... (Don't worry about this yet.)
-
 ## Complaints
 
 The Iron Yard strives to offer an amazing experience to prepare you for a career in the professional software development world. If you have any complaints, please send an email detailing the situation to your instructor and campus director and we will make our best attempt to resolve your issue. If escalation is necessary, the Director of Instruction and the Director of Global Campus Operations will make the final decision on any potential resolution to your issue.
