@@ -4,5 +4,5 @@ This is [a wiki](http://en.wikipedia.org/wiki/Wiki), essentially a set of connec
 
 * Perhaps start by reading [[Class Policies]].
 * Fuzzy on your [Assignments](About-Assignments) or just [need some help](Class-Policies#your-instructor)?
-* Looking for [the Parking Lot](Parking-Lot) or [the Course Timeline](Course-Timeline)?
+* Looking for [the Parking Lot](Parking-Lot)?
 * Maybe you want to hold a [Retrospective](Retrospectives)?
