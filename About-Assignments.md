@@ -17,7 +17,7 @@ These are the default instructions you should follow for every assignment. Addit
     * If tasks (i.e. check boxes) are provided for you in the assignment file, include them as the _description_ of your WIP Issue
     * If tasks are _not_ provided for you (as in later assignments), create your own; you will be expected to break down many assignments on your own
     * Estimate the complexity, difficulty, and risk of each major piece of the assignment with T-shirt sizes: Small (S), Medium (M), Large (L), Extra Large (XL)
-* _Check off tasks as you finish to demonstrate progress_; note the progress bar in [the Issues list](https://github.com/TheIronYard--Orlando/2015--FALL--iOS/issues) for each issue
+* _Check off tasks as you finish to demonstrate progress_; note the progress bar in [the Issues list](https://github.com/TIYRaleigh/2016--April--iOS/issues) for each issue
 * Create a new _topic_ branch in your `TIY-Assignments` repository for the assignment
     * Name the branch according to the assignment, e.g. `00--This-is-Heavy`
     * Ensure that you commit _all_ your work into that branch _only_
