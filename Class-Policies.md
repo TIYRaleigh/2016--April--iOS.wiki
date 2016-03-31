@@ -12,12 +12,11 @@ Please conduct yourself with respect for the others in your class. This should b
 
 ## Your Instructor
 
-### Ben Gohlke ([schedule](https://calendly.com/akhenaten/get-help))
+### Jeff Ligon ([schedule](https://calendly.com/jtligon/30min))
+Jeff grew up in Raleigh, and started to program, using Macs, in elementary school(Hunter), stopped in middle school(Ligon, no relation), and dabbled a bit with computers in high school(Enloe, go Eagles!). In College he folded origami to get into Design School at NC State, and held several types of design jobs all over RTP (PBM Graphics, Glaxo Wellcome, and Centerline Productions) before realizing that while creating Flash animations was fun, teaching his coworkers to program flash animations was even more fun! **He quit his job and went back to NCSU to get a programming certificate**, which seems like a good first step. It turned into an amazing first step when he met several incredible mentors who led him earn a Masters and PHD in Computer Science. Armed with fancy degrees and a desire to teach, he set out to find a job teaching near Greenville, SC. After being contacted by a Durham based company, Epocrates, he relocated to his home town, and dove into iOS Development working as part of a 25 person development team supporting the leading mobile app for Medical Professionals. 5 years of developing mobile applications for iPhone, iPad, iPod Touch and Mac have taught him how to thrive in small, medium, and large developement teams, and now he's ready to teach and mentor other aspiring developers.
 
-Ben grew up in Orlando, Florida and has been a tech nerd of one type or another his whole life. After teaching himself Linux administration and shell scripting, he tackled desktop Java development on several different projects, including one for the Department of Defense. Following some more Java development in the private sector and a dabble in Windows .NET programming for the now defunct Windows Mobile platform, he got hooked on the unique challenge presented by the limiting constraints of mobile programming. Upon the iPhone release, Ben began a 5 year exploration of Cocoa and Objective-C. Recently discovering The Iron Yard, he changed course once again to become the iOS instructor for TIY's Orlando campus. Ben is ready to dive in head first and do his best to serve The Iron Yard and its students well. Oh, and occasionally he likes to actually dive for real, mostly in the spectacular reefs and shipwrecks off the coast of Florida.
-
-* github: [@jcgohlke](https://github.com/jcgohlke)
-* twitter: [@akhenaten](https://twitter.com/akhenaten)
+* github: [@jtligon](https://github.com/jtligon)
+* twitter: [@jeffro_ligon](https://twitter.com/jeffro_ligon)
 
 ### Instructor Office Hours
 
